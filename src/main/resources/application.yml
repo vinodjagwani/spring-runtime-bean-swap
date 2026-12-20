@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: spring-runtime-bean-swap
+  mvc:
+    problemdetails:
+      enabled: true
+
+app:
+  pricing:
+    # Strategy active at startup: standard or blackfriday.
+    # It can be changed at runtime with POST /api/v1/pricing/{strategy}; editing this file needs a restart.
+    initial-strategy: standard
